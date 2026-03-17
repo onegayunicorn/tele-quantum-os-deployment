@@ -1,0 +1,36 @@
+{
+  "system_id": "TELE-MOTO-G35-001",
+  "version": "1.0.0",
+  "quantum_mesh": {
+    "enabled": true,
+    "nodes": [
+      "MOTO_G35_PRIMARY",
+      "SD_CARD_AI_CACHE",
+      "USB_ORBIT_SYSTEM",
+      "ALIEN_PC",
+      "MOODCHROMA_BCI",
+      "TAKA_CORE",
+      "GITHUB_MIRROR"
+    ],
+    "encryption": "post_quantum"
+  },
+  "repositories": {
+    "enabled": true,
+    "auto_sync": true,
+    "paths": {
+      "deepseek": "/data/data/com.termux/files/home/deepseek_orchestration",
+      "taka": "/data/data/com.termux/files/home/Taka-ai-core",
+      "alienpc": "/data/data/com.termux/files/home/Alienpc-",
+      "moodchroma": "/data/data/com.termux/files/home/MoodChromaPublic",
+      "copilot": "/data/data/com.termux/files/home/Copilot-",
+      "tele": "/data/data/com.termux/files/home/Tele",
+      "quantumforge": "/data/data/com.termux/files/home/QuantumForge"
+    }
+  },
+  "npu": {
+    "enabled": true,
+    "device": "/dev/npu",
+    "cores": 4,
+    "memory": 1024
+  }
+}
